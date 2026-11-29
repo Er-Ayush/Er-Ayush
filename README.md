@@ -15,7 +15,7 @@
 
 - 📫 How to reach me **ayush220802@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1VgdDJjC7HKdKA01feaSYUmGFJTmII-rr/view?usp=sharing](https://drive.google.com/file/d/1VgdDJjC7HKdKA01feaSYUmGFJTmII-rr/view?usp=sharing)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1KZ4IT4i9w28ipRTBwOyy70qWLre-CZCa/view?usp=sharing](https://drive.google.com/file/d/1KZ4IT4i9w28ipRTBwOyy70qWLre-CZCa/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
